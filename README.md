@@ -3,7 +3,7 @@
 8N1 UART (transmitter, receiver, baud generator, FIFO) with a self-checking testbench.
 
 ## Status
-- [ ] Baud rate generator
+- [x] Baud rate generator
 - [ ] UART transmitter
 - [ ] UART receiver
 - [ ] Loopback test
