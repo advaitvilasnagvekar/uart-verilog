@@ -4,7 +4,7 @@
 
 ## Status
 - [x] Baud rate generator
-- [ ] UART transmitter
+- [x] UART transmitter
 - [ ] UART receiver
 - [ ] Loopback test
 - [ ] FIFO
