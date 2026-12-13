@@ -5,8 +5,7 @@
 ## Status
 - [x] Baud rate generator
 - [x] UART transmitter
-- [ ] UART receiver
-- [ ] Loopback test
+- [x] UART receiver
 - [ ] FIFO
 - [ ] Top module
 
