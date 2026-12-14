@@ -13,7 +13,7 @@ module uart_rx_tb_final_code;
     wire[7:0] data_out;
     baud_rate_generator baud_rate_gen(.clk(clk), .reset(reset), .tx_enb(tx_enb), .rx_enb(rx_enb));
     uart_tx uart_transmitter(.clk(clk), .reset(reset), .data_in(data_in), .enb(tx_enb), .wr_enb(wr_enb), .tx(tx), .busy(busy));
-    uart_rx uart_receiver(.clk(clk), .reset(reset), .rdy_clr(rdy_clr), .clk_enb(rx_enb), .rx(tx), .rdy(rdy), .data_out(data_out));
+    uart_rx dut(.clk(clk), .reset(reset), .rdy_clr(rdy_clr), .clk_enb(rx_enb), .rx(tx), .rdy(rdy), .data_out(data_out));
      initial begin
         clk=1'b0;
         forever #10 clk=~clk;
