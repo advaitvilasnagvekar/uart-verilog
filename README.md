@@ -6,7 +6,7 @@
 - [x] Baud rate generator
 - [x] UART transmitter
 - [x] UART receiver
-- [ ] FIFO
+- [x] FIFO
 - [ ] Top module
 
 ## Tools
