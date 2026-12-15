@@ -15,10 +15,11 @@ module baud_rate_generator(input clk, input reset,output tx_enb, output rx_enb);
         end
     end
     always @(posedge clk) begin
-        if(counter_rx == 10'd325) begin
+        if(counter_rx == 10'd324) begin
             counter_rx <= 10'd0;
         end else begin
             counter_rx <= counter_rx + 1'b1;
         end
     end
+    
 endmodule

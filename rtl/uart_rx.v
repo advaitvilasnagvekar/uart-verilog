@@ -44,14 +44,16 @@ module uart_rx(input clk, reset, rdy_clr, clk_enb, rx, output reg rdy, output re
                         state<=STOP;
                     end  
                 end
-                STOP:begin
-                    if(sample==4'd15) begin
-                        state<=START;
-                        rdy<=1'b1;
-                        data_out<=temp_register;
-                        sample<=4'd0;
+                
+                STOP: begin
+                    if (sample == 4'd7) begin
+                        state    <= START;
+                        rdy      <= 1'b1;
+                        data_out <= temp_register;
+                        sample   <= 4'd0;
+                    end else begin
+                        sample <= sample + 4'd1;
                     end
-                    else sample<=sample+4'd1;
                 end
                 default:begin
                     state<=START;

@@ -7,7 +7,7 @@
 - [x] UART transmitter
 - [x] UART receiver
 - [x] FIFO
-- [ ] Top module
+- [x] Top module
 
 ## Tools
 Icarus Verilog, GTKWave, VS Code

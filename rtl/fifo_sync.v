@@ -1,9 +1,9 @@
-module fifo_sync(input clk, rst_n, wr_en, rd_en, cs, input [31:0] data_in, output reg [31:0] data_out, output full, empty);
+module fifo_sync(input clk, reset, wr_en, rd_en, cs, input [7:0] data_in, output reg [7:0] data_out, output full, empty);
     reg[3:0 ] wr_ptr, rd_ptr;
-    reg[31:0] fifo[0:7];
+    reg[7:0] fifo[0:7];
 
-    always@(posedge clk or negedge rst_n) begin
-        if(!rst_n) begin
+    always@(posedge clk or posedge reset) begin
+        if(reset) begin
             wr_ptr <= 4'b0;
             rd_ptr <= 4'b0;
         end 
